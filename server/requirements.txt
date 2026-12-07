@@ -5,4 +5,4 @@ python-multipart>=0.0.34
 anyio>=4.16.0
 # Transitive security floors (Dependabot / GHSA)
 h11>=0.16.0
-idna>=3.20
+idna>=3.21
